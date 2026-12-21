@@ -7,8 +7,10 @@ Repositorio donde llevo el seguimiento de mi progreso como programador: ejercici
 | Carpeta | Tema | Qué contiene |
 | --- | --- | --- |
 | `00-diagnostico/` | Diagnóstico inicial | 8 ejercicios para medir mi punto de partida |
-| `01-basicos/` | Variables, tipos, operadores, entrada y salida | Ejercicios 1 a 8, calculadora de promedio ponderado y evaluación de la semana 2 |
-| `02-condicionales/` | `if`, `elif` y `else` | En progreso |
+| `01-basicos/` | Variables, tipos, operadores, entrada y salida | Ejercicios 1 a 8, calculadora de promedio ponderado y, en `evaluacion/`, la evaluación de la semana 2 |
+| `02-condicionales/` | `if`, `elif` y `else` | Ejercicios 1 a 8 con comentarios y menú de cafetería; la evaluación de la semana 3 irá en `evaluacion/` |
+
+Siguiente tema: ciclos (`while` y `for`).
 
 ## Cómo ejecutar los programas
 
@@ -16,6 +18,7 @@ Necesitas Python 3.13. Desde la carpeta del repositorio, ejecuta un programa con
 
 ## Convenciones
 
-- Cada ejercicio es un archivo `ejNN_nombre.py`.
-- Un commit por ejercicio, con el mensaje en inglés.
-- Los ejercicios de evaluación los resuelvo sin IA ni apuntes.
+- Cada ejercicio es un archivo `ejNN_nombre.py`. Las evaluaciones son `evalNN_nombre.py` y van en la carpeta `evaluacion/` de cada tema.
+- Los programas llevan comentarios que explican qué hacen.
+- Un commit por ejercicio, con el mensaje en inglés (por ejemplo, `Add exercise 1: largest of three numbers`).
+- Las evaluaciones las resuelvo sin IA ni apuntes.
