@@ -11,5 +11,5 @@
 n = int(input("Ingresa un número: "))
 suma = 0
 for i in range (1,n + 1): # Repeat the loop from 1 to n
-    suma = suma + i 
+    suma = suma + i # Add the current number to the total sum
 print(f"{suma}")
